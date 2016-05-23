@@ -1,1 +1,1 @@
-Welcome to the Alguna wiki!
+[[Alguna]]
