@@ -14,6 +14,7 @@ Une fois que c'est faire revient sur cette page pour la suite des instructions.
 
 Sur le "**sketchpad**", il y a déjà un programme en bas, et le résultat du programme est en haut dans une boîte.
 Ce programme affiche un cercle dont les couleurs changent. 
+
 Pose ton curseur dans le cercle et trace une ligne. 
 Que se passe t'il ?
 
