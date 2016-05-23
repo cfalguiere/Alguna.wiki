@@ -5,4 +5,4 @@
 
 [[Sortir le robot du labyrinthe]]
 
-[[Utiliser l'Arduino]]
+[[Utiliser l'Arduino|http://cfalguiere.github.io/LabRPG/#/game]]
