@@ -19,5 +19,6 @@ Que se passe t'il ?
 
 [>] 
 
-C'est un exemple simple de programme. 
+Le sketchpad exécute un programme simple. 
+
 [[Qu'est ce qu'un programme|Processing Presentation 2]]
