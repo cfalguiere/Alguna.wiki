@@ -6,7 +6,7 @@ Processing permet d'écrire des programmes. Un **programme**, c'est un peu comme
 
 On va utiliser Processing sur un site Web sans rien installer pour découvrir ce qu'on peut faire avec. 
 
-_Astuce: Il est possible d'installer Processing sur ton ordinateur si tu n'as pas accès à nternet tout le temps._
+_Astuce: Il est possible d'installer Processing sur ton ordinateur si tu n'as pas accès à nternet tout le temps. Tu pourras le faire plus tard._
 
 Maintenant ouvre **OpenProcessing** et crée un programme en utilisant le lien "create new sketch" sur la droite de la page.
 Une fois que c'est faire revient sur cette page pour la suite des instructions.
