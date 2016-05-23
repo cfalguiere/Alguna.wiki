@@ -21,4 +21,4 @@ Que se passe t'il ?
 
 Le sketchpad exécute un programme simple. 
 
-[[Qu'est ce qu'un programme|Processing Presentation 2]]
+[[Qu'est ce qu'un programme ?|Processing Presentation 2]]
