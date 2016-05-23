@@ -9,5 +9,10 @@ Si tu as besoin d'informations tu pourra trouver les documenations dans ces site
 * [[Documentation plus complète mais en anglais|https://processing.org/tutorials/]]
 
 Maintenant ouvre OpenProcessing et crée un programme en utilisant le lien "create new sketch" sur la droite de la page.
+Une fois que c'est faire revient sur cette page.
 [[Ouvrir OpenProcessing|http://www.openprocessing.org/]]
 
+Sur le "sketchpad", le résultat du programme est en haut le programme en bas.
+Ce programme affiche un cercle dont les couleurs changent. Pose ton curseur dans le cercle et trace une ligne. Que se passe t'il ?
+
+[]
