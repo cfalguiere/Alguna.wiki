@@ -23,6 +23,6 @@ Que se passe t'il ?
 
 [>] 
 
-Le sketchpad exécute un programme simple. 
+Le sketchpad a exécuté un programme simple écrit avec Processing. 
 
 [[Qu'est ce qu'un programme ?|Processing Presentation 2]]
