@@ -10,6 +10,7 @@ _Astuce: Il est possible d'installer Processing sur ton ordinateur si tu n'as pa
 
 Maintenant ouvre **OpenProcessing** et crée un programme en utilisant le lien "create new sketch" sur la droite de la page.
 Une fois que c'est faire revient sur cette page pour la suite des instructions.
+
 [[Ouvrir OpenProcessing|http://www.openprocessing.org/]]
 
 [>]
