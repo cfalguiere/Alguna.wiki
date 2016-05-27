@@ -104,7 +104,7 @@ Que se passe t'il si tu ajoutes un rectangle après l'elipse ?
   rect(0, 0, w, h);
   ellipse(width/2, height/2, 80, 160)
   rect(w, w, w/2, h/2);
----
+```
 
 
 
