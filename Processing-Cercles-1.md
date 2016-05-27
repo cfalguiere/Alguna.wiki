@@ -29,3 +29,5 @@ rgb(2,136,209) -> color(2,136,209)
   fill(color(255,255,255), 127);   transparence -> 0 à  255
   ellipse(width/2, height/2, 40, 40);
 
+ //fill(color(2,136,209));   
+  //ellipse(width/2, height/2, 80, 80);
