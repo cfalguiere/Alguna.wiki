@@ -1,5 +1,6 @@
-Pour commencer on dessiner un cercle d'une couleur. 
-Enlève, les lignes qui affichent le cercle pour avoir ce qui suit
+On va commencer nos propres dessins. 
+
+Pour commencer enlève, les lignes qui affichent le cercle pour avoir ce qui suit
 
 ```
 int counter;
