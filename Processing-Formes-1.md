@@ -96,9 +96,9 @@ Que constates tu ?
 
 [>]
 
-Le cercle est une forme. Il est plein et par défaut il est plein de blanc. Et comme il est plein il recouvre le rectangle.
+Le cercle est une forme. Il est rempli et par défaut il est rempli de blanc. 
 
-Que se passe t'il si tu ajoutes un rectangle après l'elipse ?
+Que se passe t'il si tu ajoutes un rectangle après l'ellipse ?
 ```
   h = height/2
   w = width/2
@@ -107,6 +107,13 @@ Que se passe t'il si tu ajoutes un rectangle après l'elipse ?
   rect(w, w, w/2, h/2);
 ```
 
+[>]
+
+Les formes se recouvrent dans l'ordre où tu les dessines. 
+
+Puisqu'elles sont remplies d'une couleur, comment peut-on choisir la couleur ?
+
+[[Les Couleurs|Processing Couleurs 1]]
 
 
 
