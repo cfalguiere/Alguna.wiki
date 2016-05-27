@@ -139,7 +139,7 @@ pour
   colorMode(HSB, 360, 100, 100, 100, 100);   //set colors to Hue, Saturation, Brightness mode 
 ```
 
-Si tu reessaye maintenant ça doit être bon. le blanc est là, mais on vois la couleur du grand cercle au travers.
+Si tu reessaye maintenant ça doit être bon. le blanc est là, mais on voit la couleur du grand cercle au travers.
 
 [>]
 
