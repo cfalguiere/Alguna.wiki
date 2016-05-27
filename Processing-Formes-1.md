@@ -111,7 +111,26 @@ Que se passe t'il si tu ajoutes un rectangle après l'ellipse ?
 
 Les formes se recouvrent dans l'ordre où tu les dessines. 
 
-Puisqu'elles sont remplies d'une couleur, comment peut-on choisir la couleur ?
+Nous allons passer aux couleurs, Mais avant nous allons mettre de côté cette scene. 
+
+Crée la fonction sceneFormes() en dessous de draw() et déplaces le code qui dessine cette scéne. Une fois que c'est fait tu peux appeler la fonction sceneFormes() depuis draw() et tu devrais voir la même scéne.
+
+```
+void draw() {  //draw function loops 
+  counter++;
+  scene1()
+}
+
+void scene1() {
+  h = height/2
+  w = width/2
+  rect(0, 0, w, h);
+  ellipse(width/2, height/2, 80, 160)
+  rect(w, w, w/2, h/2);
+}
+```
+
+On est prêt pour les couleurs.
 
 [[Les Couleurs|Processing Couleurs 1]]
 
