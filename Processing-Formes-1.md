@@ -89,7 +89,7 @@ Ajoute ceci après le dessin de rect
   w = width/2
   rect(0, 0, w, h);
   ellipse(width/2, height/2, 80, 160)
----
+```
 
 Que constates tu ?
 
