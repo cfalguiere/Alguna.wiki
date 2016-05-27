@@ -13,150 +13,99 @@ void setup() {  //setup function called initially, only once
 
 void draw() {  //draw function loops 
   counter++;
-  noStroke();
 }
 ```
 
-Pour dessiner un cercle on va juste rajoute ces lignes dans draw
+On va commencer par dessiner une ligne en travers du canevas. Ajoute ce qui suit dans draw()
 ```
-  fill(142, 252, 209)
-  ellipse(width/2, height/2, 80, 80)
+  line(0,0,width, height)
+```
+La première partie 0,0 correspond au point le plus en haut et à gauche. 
+La première partie width,height correspond au point le plus en bas et à droite.
+
+Les points sont toujours repérés par 
+- la position horizontale (on parle aussi de x) 
+- la position verticale (on parle aussi de y)
+
+x=0 est à gauche
+x=width est à droite
+y=0 est en haut
+y=height est en bas 
+
+Les mots width et height sont des valeurs que Processing met à disposition pour connaître la taille.
+Ce sont des variables. 
+
+Au début du programme size(255,255) indique que le dessin fait 255 points de large et 255 points de haut et donc Processing sait ce qu'il doit mettre dans width et height.
+
+Comment pourrais tu dessiner une ligne de en haut à gauche vers en bas à gauche ?
+Tu dois d'abord définir le premier point (en haut à gauche), puis le deuxième point (en bas à gauche)
+
+[>]
+
+Tu peux dessiner une ligne verticale de bas en haut de cette manière
+```
+  line(0,0,0, height)
+```
+
+Essaye de dessiner une ligne verticale de la moitié de la hauteur. 
+Astuce: crée une variable h pour la hauteur de ton trait
+```
+  h = height/2
+  line(0,0,0, h)
+```
+
+
+Que faut il faire pour fermer le carré ?
+_Astuce: à chaque ligne tu peux partir du point de fin de la ligne précédente._
+_Astuce: crée une autre variable w pour la largeur._
+
+[>]
+
+```
+  h = height/2
+  w = width/2
+  line(0, 0, 0, h) ; // bord gauche - déplacement vertical 
+  line(0,h, w, h) ; // bord bas - déplacement horizontal
+  line(w, h, w, 0)  ; // bord droit - déplacement vertical 
+  line(w, 0, 0, 0)  ; // bord haut - déplacement horizontal 
+```
+
+En fait il y a plus simple pour dessiner un carré.
+```
+  h = height/2
+  w = width/2
+  rect(0, 0, w, h);
+```
+
+Les mots line ou rect sont des fonctions. Les fonctions prennent des paramètres et font quelque chose avec. 
+- La fonction line prend les x et y de deux points et dessine une ligne
+- La fonction rect prend les x et y du centre, la largeur et la hauteur et dessine un rectangle (ou un carré si largeur - hauteur)
+
+Il existe un autre fonction pour dessiner un cercle ou un ovale
+
+Ajoute ceci après le dessin de rect
+```
+  h = height/2
+  w = width/2
+  rect(0, 0, w, h);
+  ellipse(width/2, height/2, 80, 160)
 ---
 
-Qu'est ce qui est dessiné ?
+Que constates tu ?
 
 [>]
 
-Maintenant ajoute un autre cercle à la suite
+Le cercle est une forme. Il est plein et par défaut il est plein de blanc. Et comme il est plein il recouvre le rectangle.
+
+Que se passe t'il si tu ajoutes un rectangle après l'elipse ?
 ```
-  fill(0,0,255);   
-  ellipse(width/2, height/2, 40, 40)
-```
-
-De quelle couleur est le petit cercle ?
-
-[>]
-
-Comment marchent les couleurs ?
-
-La ligne colorMode(HSB) indique que l'on veut utiliser le mode HSB. HSB signifie
-- Hue : c'est la couleur de rouge à violet, en passant par orange, jaune, vert, bleu
-- Saturation qui est la quantité de couleur : 0 est incolore et quand la valeur est grande la couleur est de plus en plus dense
-- Brightness (qui veut dire luminosité en anglais) : 0 est noir et quand la valeur est grande la quantité de blanc augmente
-
-Dans la ligne suivante 142 correspond à un bleu, 252 dit qu'il est très saturé et 209 qu'il est plutôt clair
-      fill(142, 252, 209)
-
-Celle ci est du blanc. 255 est une grande valeur de blanc, le 2ième 0 indique une absence de couleur, et le 1er 0 ne sert à rien pour le blanc
-      fill(0,0,255)
-
-Comment ferait tu du noir ?
-
-[>] 
-
-Juste pour bien comprendre, que ce passe t'il si tu met 255 dans les 2 derniers paramètres de fill
-     fill(0,255,255);   
-     ellipse(width/2, height/2, 40, 40)
-
-[>]
-
-Et maintenant la moitié moins de saturation
+  h = height/2
+  w = width/2
+  rect(0, 0, w, h);
+  ellipse(width/2, height/2, 80, 160)
+  rect(w, w, w/2, h/2);
+---
 
 
-  fill(color(255,255,255), 127);   transparence -> 0 à  255
-  ellipse(width/2, height/2, 40, 40);
 
- //fill(color(2,136,209));   
-  //ellipse(width/2, height/2, 80, 80);
-
-
-dessiner des balles superposées
-hauteur fait 250
-
-  fill(color(2,136,209));   
-  ellipse(width/2, 50, 80, 80);
-  ellipse(width/2, 100, 60, 60);
-  ellipse(width/2, 150, 40, 40);
-  ellipse(width/2, 200, 20, 20);
-
-  fill(color(2,136,209));   
-  ellipse(width/2, 50, 80, 80);
-  ellipse(width/2, 50+80, 60, 60);
-  ellipse(width/2, 50+80+60, 40, 40);
-  ellipse(width/2, 50+80+60+40, 20, 20);
-
-  i = 1
-  hauteur = 50
-  nombreCercles = 4
-  while ( i <= nombreCercles ) {
-      ellipse(width/2, hauteur*i, 50, 50);
-      i++
-  } 
-
-
- i = 1
-  hauteur = 50
-  nombreCercles = 4
-  while ( i <= nombreCercles ) {
-      diametre = (nombreCercles-i+1) * 20    
-      ellipse(width/2, hauteur, diametre, diametre);
-      hauteur += diametre
-      i++
-  } 
-
-  i = 0
-  hauteur = 50
-  nombreCercles = 4
-  while ( i < nombreCercles ) {
-      diametre = (nombreCercles-i) * 20    
-      ellipse(width/2, hauteur, diametre, diametre);
-      hauteur += diametre
-      i++
-  } 
-
-
-rainbow color
- colorMode(HSB,4)
-
-  i = 1
-  hauteur = 50
-  nombreCercles = 4
-  while ( i <= nombreCercles ) {
-      fill(i, 255, 255)
-      diametre = (nombreCercles-i+1) * 20    
-      ellipse(width/2, hauteur, diametre, diametre);
-      hauteur += diametre
-      i++
-  } 
-
-
-convertisseur et color picker
-http://www.color-blindness.com/color-name-hue/
-RGB: 2 136 209
-HSL: 201° 99% 81%
-Hex: #0288D1
-
-  colorMode(HSB, 360, 100, 100)
-  counter = 0;
-}
-
-void draw() {  //draw function loops 
-  counter++;
-  noStroke();
-
-  i = 1
-  hauteur = 50
-  nombreCercles = 4
-  while ( i <= nombreCercles ) {
-      fill(201, 99*i/nombreCercles, 82)
-      diametre = (nombreCercles-i+1) * 20    
-      ellipse(width/2, hauteur, diametre, diametre);
-      hauteur += diametre
-      i++
-  } 
-
-///
-Mode couleur par défaut RGB 
-//http://www.materialui.co/colors + RGB
-rgb(2,136,209) -> color(2,136,209)
 
