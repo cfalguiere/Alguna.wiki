@@ -118,10 +118,10 @@ Crée la fonction sceneFormes() en dessous de draw() et déplaces le code qui de
 ```
 void draw() {  //draw function loops 
   counter++;
-  scene1()
+  sceneFormes()
 }
 
-void scene1() {
+void sceneFormes() {
   h = height/2
   w = width/2
   rect(0, 0, w, h);
